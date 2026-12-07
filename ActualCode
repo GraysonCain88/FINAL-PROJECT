@@ -1,0 +1,195 @@
+
+science_easy_questions = [
+    "What planet is called the Red Planet?   a) Venus   b) Mars   c) Jupiter   d) Mercury",
+    "What planet is closest to the sun?   a) Mercury   b) Mars   c) Venus   d) Earth",
+    "Which of these is not a state of matter?   a) Magma  b) Air   c) Liquid   d) Gas",
+    "How many legs does a spider have?   a) 6   b) 8   c) 10   d) 12",
+    "Who was the first Computer Programmer?   a) Alan Turing   b) Charles Darwin   c) Ada Lovelace   d) Kanye West",
+]
+science_easy_answers = ["b", "a", "a", "b", "c"]
+
+science_medium_questions = [
+    "What process is it called where plants get food?   a) Evaporation   b) Condensation   c) Photosynthesis   d) Water cycle",
+    "What is the chemical symbol for silver?   a) Au   b) Ag   c) Si  d) Sv",
+    "What is the hardest material?   a) Copper   b) Steel   c) Diamond   d) Vibranium",
+    "What is the powerhouse of the cell?   a) Mitochondria   b) Nucleus   c) Cytoplasm   d) Ribosome",
+    "How many bones does a person have?   a) 186   b) 206   c) 226   d) 256",
+]
+science_medium_answers = ["c", "b", "c", "a", "b"]
+
+science_hard_questions = [
+    "About how fast is light speed (not talking about star wars)?   a) 300,000 km/s   b) 30,000 km/s   c) 3,000,000 km/s   d) 3,000 km/s",
+    "What is Earth's atmosphere mostly made of?   a) Oxygen   b) Nitrogen   c) Argon   d) Carbon dioxide",
+    "How many elements are on the table of elements?   a) Probably like 5   b) 118   c) 132   d) 200",
+    "What is used to measure sound frequency?   a) Decibels   b) Hertz   c) Pitch per second   d) Beats",
+    "What is the stody of Marine Life called?   a) Marine Biology   b) Oceanology   c) Marine ecology   d) Nautical Biology",
+]
+science_hard_answers = ["a", "b", "b", "b", "a"]
+
+history_easy_questions = [
+    "Who was the first U.S. president?   a) George Washington   b) Thomas Jefferson   c) John Adams   d) Abraham Lincoln",
+    "Who was Ghenghis Khan?   a) Four-time Olympic Gold-Medalist   b) Leader of the Mongols  c) Lead Singer of Nirvanna   d) Created the Telephone ",
+    "Which ship sank in 1912 after hitting an iceberg?   a) Titanic   b) Lusitania   c) Bismarck   d) Mayflower",
+    "What current country used to be the Soviet Union?   a) Slovakia   b) Russia   c) Jamaica   d) Slovenia",
+    "Who has won the most gold medals in Olympic History?   a) Katie Ledecky   b) Simone Biles   c) Michael Phelps   d) Usain Bolt",
+]
+history_easy_answers = ["a", "b", "a", "b", "c"]
+
+history_medium_questions = [
+    "In what year was the Declaration of Independence signed?   a) 1492   b) 1776   c) 1812   d) 1865",
+    "In what year did World War II end?   a) 1939   b) 1945   c) 1950   d) 1918",
+    "Who of these Beatles was the drummer?   a) John Lennon   b) George Harrison   c) Ringo Starr   d) Paul McCartney",
+    "Who is on the fifty dollar bill?   a) Andrew Jackson   b) Ullyses S. Grant   c) Kanye West   d) Howard Taft",
+    "What is the third amendment?   a) Right to bear arms   b) Freedom of Speech  c) No Quartering of Soldiers   d) Freedom of the press",
+]
+history_medium_answers = ["b", "b", "c", "b", "c"]
+
+history_hard_questions = [
+    "Which empire was ruled by Vladmir Lennon?   a) Ottoman   b) Serbian   c) Russian   d) Chinese",
+    "In what year did the Berlin Wall fall?   a) 1979   b) 1985   c) 1989   d) 1991",
+    "Which treaty ended World War I with Germany?   a) Treaty of Versailles   b) Treaty of Paris   c) Treaty of Ghent   d) Treaty of Tordesillas",
+    "What event triggered the Boston Tea Party?   a) Boston Revolution   b) The war of Boston   c) Boston Massacre   d) Boston Surprise",
+    "Who created the hit song P.Y.T.   a) Prince   b) Michael Jackson   c) Kanye West   d) Marvin Gaye",
+]
+history_hard_answers = ["c", "c", "a", "c", "b"]
+
+geography_easy_questions = [
+    "How many oceanas are there?   a) 6   b) 8   c) 3   d) 5",
+    "What is the capital of France?   a) Paris   b) Lyon   c) Marseille   d) Nice",
+    "What is the smallest Continent?   a) Asia   b) Europe   c) Australia   d) Africa",
+    "What is the most common sport in the world?   a) Baseball   b) Soccer   c) Football   d) Golf",
+    "What is the Capital of Texas?   a) San Antonio   b) Houston   c) Austin   d) El Paso",
+]
+geography_easy_answers = ["d", "a", "c", "b", "c"]
+
+geography_medium_questions = [
+    "Which of these countries are islands?   a) Hawaii   b) Jamaica   c) Italy   d) Brazil",
+    "Which is the largest hot desert in the world?   a) Sahara   b) Gobi   c) Kalahari   d) Arabian",
+    "Where did Hockey originate?  a) United States   b) Canada   c) Greenland   d) Iceland",
+    "What is the largest mountain range in the US?   a) Andes   b) Alps   c) Appalachians   d) Rockies",
+    "Where is the Grand Canyon Located?   a) Montana   b) Utah   c) New Mexico   d) Arizona",
+]
+geography_medium_answers = ["b", "a", "b", "d", "d"]
+
+geography_hard_questions = [
+    "What is the largest great lake?   a) Lake Erie   b) Lake Superior   c) Lake Michigan   d) Lake Ontario",
+    "What is the smallest country?   a) Rhode Island   b) Maldives   c) Vatican City   d) San Marino",
+    "Which of these countries are communist today?  a) Czechoslovakia   b) Russia   c) Cuba   d) Philippines",
+    "What is the capital of Kazakhstan?   a) Almaty   b) Tashkent   c) Bishkek   d) Astana",
+    "Which River are Pink Dolphins found in?   a) Schuykil  b) Rio Grande   c) Amazon   d) Venenzuelan",
+]
+geography_hard_answers = ["b", "c", "c", "d", "c"]
+
+money = 20000
+total_cash = []  
+
+print("=================================")
+print("     WHO WANTS TO GET RICH??")
+print("=================================")
+print("You currently have 20,000$")
+print("Rules: You must get 100,000$ to win,")
+print("Each round you pick a category and a difficulty.")
+print("Harder questions are worth more money.")
+print("You can wager the full amount or $0.")
+
+for round_number in range(1, 6):
+    print()
+    print("===== ROUND", round_number, "of 5 =====")
+    print("You have " + str(money),"$")
+    print()
+
+    print("1) Science")
+    print("2) History")
+    print("3) Geography")
+    category = input("Pick a category (1, 2, or 3): ")
+    while category != "1" and category != "2" and category != "3":
+        category = input("Please type 1, 2, or 3: ")
+
+    print()
+    print("1) Easy questions will get you $10000")
+    print("2) Medium questions will get you $20000")
+    print("3) Hard questions will get you $30000")
+    difficulty = input("Pick a difficulty (1, 2, or 3): ")
+    while difficulty != "1" and difficulty != "2" and difficulty != "3":
+        difficulty = input("Please type 1, 2, or 3: ")
+
+    if difficulty == "1":
+        value = 10000
+    elif difficulty == "2":
+        value = 20000
+    else:
+        value = 30000
+
+    index = round_number - 1
+    if category == "1" and difficulty == "1":
+        question = science_easy_questions[index]
+        answer = science_easy_answers[index]
+    elif category == "1" and difficulty == "2":
+        question = science_medium_questions[index]
+        answer = science_medium_answers[index]
+    elif category == "1" and difficulty == "3":
+        question = science_hard_questions[index]
+        answer = science_hard_answers[index]
+    elif category == "2" and difficulty == "1":
+        question = history_easy_questions[index]
+        answer = history_easy_answers[index]
+    elif category == "2" and difficulty == "2":
+        question = history_medium_questions[index]
+        answer = history_medium_answers[index]
+    elif category == "2" and difficulty == "3":
+        question = history_hard_questions[index]
+        answer = history_hard_answers[index]
+    elif category == "3" and difficulty == "1":
+        question = geography_easy_questions[index]
+        answer = geography_easy_answers[index]
+    elif category == "3" and difficulty == "2":
+        question = geography_medium_questions[index]
+        answer = geography_medium_answers[index]
+    else:
+        question = geography_hard_questions[index]
+        answer = geography_hard_answers[index]
+
+    print(question)
+
+    guess = input("Your answer (a, b, c, or d): ").lower()
+    while guess != "a" and guess != "b" and guess != "c" and guess != "d":
+        guess = input("Please type a, b, c, or d: ").lower()
+
+    bet = input("Wager the full $" + str(value) + "? (y or n): ").lower()
+    while bet != "y" and bet != "n":
+        bet = input("Please type y or n: ").lower()
+
+    if bet == "y":
+        wager = value
+    else:
+        wager = 0
+
+    if guess == answer:
+        money = money + wager
+        print("CORRECT! You win $" + str(wager))
+        for i in range(1, 7):
+            print("$ " * i + "CORRECT!" + " $" * i)
+        
+    else:
+        money = money - wager
+        
+        if money < 0:
+            money = 0
+        print("WRONG! The correct answer was " + answer)
+        print("You lose $" + str(wager))
+        for i in range(1, 7):
+            print("X " * i + "WRONG!" + " X" * i)
+
+    total_cash.append(money)
+
+print("=================================")
+print("Your money after each round:")
+for amount in total_cash:
+    print("$" + str(amount))
+print("=================================")
+print("FINAL TOTAL: $" + str(money))
+
+if money >= 100000:
+    print("*** CONGRATS GRAYSON OR PROFESSOR ROSEN YOU BEAT THE GAME! GO TAKE A NAP OR SOMETHING TO CELEBRATE!! ***")
+else:
+    print("*** SORRY PROFESSOR ROSEN OR GRAYSON! YOU LOST THIS TIME BUT YOU SHOULD TRY AGAIN! ***")
