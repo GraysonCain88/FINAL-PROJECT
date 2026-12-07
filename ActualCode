@@ -2,7 +2,7 @@
 science_easy_questions = [
     "What planet is called the Red Planet?   a) Venus   b) Mars   c) Jupiter   d) Mercury",
     "What planet is closest to the sun?   a) Mercury   b) Mars   c) Venus   d) Earth",
-    "Which of these is not a state of matter?   a) Magma  b) Air   c) Liquid   d) Gas",
+    "Which of these is not a state of matter?   a) Magma  b) Solid   c) Liquid   d) Gas",
     "How many legs does a spider have?   a) 6   b) 8   c) 10   d) 12",
     "Who was the first Computer Programmer?   a) Alan Turing   b) Charles Darwin   c) Ada Lovelace   d) Kanye West",
 ]
@@ -45,7 +45,7 @@ history_medium_questions = [
 history_medium_answers = ["b", "b", "c", "b", "c"]
 
 history_hard_questions = [
-    "Which empire was ruled by Vladmir Lennon?   a) Ottoman   b) Serbian   c) Russian   d) Chinese",
+    "Which empire was ruled by Vladmir Lenin?   a) Ottoman   b) Serbian   c) Russian   d) Chinese",
     "In what year did the Berlin Wall fall?   a) 1979   b) 1985   c) 1989   d) 1991",
     "Which treaty ended World War I with Germany?   a) Treaty of Versailles   b) Treaty of Paris   c) Treaty of Ghent   d) Treaty of Tordesillas",
     "What event triggered the Boston Tea Party?   a) Boston Revolution   b) The war of Boston   c) Boston Massacre   d) Boston Surprise",
